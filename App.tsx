@@ -1,20 +1,24 @@
+import React from 'react';
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import AppNavigator from './_src/navigation/AppNavigator';
 
-export default function App() {
+const App: React.FC = () => {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
+    <SafeAreaProvider>
       <StatusBar style="auto" />
-    </View>
+      <AppNavigator />
+    </SafeAreaProvider>
   );
-}
+};
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+export default App;
+
+
+
+/*<!-- CODE ATTRIBUTION -->
+<!-- TITLE: Responsive Navigation Bar Example -->
+<!-- AUTHOR: W3Schools Online Web Tutorials -->
+<!-- DATE: Accessed on 31 October 2025 -->
+<!-- VERSION: Example available on W3Schools Responsive Navigation Bar Tutorial -->
+<!-- AVAILABLE: https://www.w3schools.com/howto/howto_js_topnav_responsive.asp -->*/
